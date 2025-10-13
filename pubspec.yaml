@@ -18,8 +18,18 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  
+  icons_launcher: ^3.0.3
 
   flutter_lints: ^2.0.0
 
 flutter:
   uses-material-design: true
+
+icons_launcher:
+    image_path: "assets/megamind.png"
+    platforms:
+      android:
+        enable: true
+      ios:
+        enable: true
