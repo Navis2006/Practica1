@@ -15,6 +15,8 @@ dependencies:
   english_words: ^4.0.0
   provider: ^6.0.0
 
+  splash_master: ^0.0.3
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -25,6 +27,26 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  assets:
+        - assets/
+        - assets/animations/  
+
+splash_master:
+  # Un color de fondo simple que coincida con el de tu animación.
+  color: "#FFFFFF" 
+  
+  # La ruta a tu IMAGEN de respaldo/logo (.png).
+  # Esta imagen se mostrará por un breve instante.
+  image: 'assets/images/megamind' # <- ¡AQUÍ VA EL .PNG!
+  android_gravity: 'center'
+  ios_content_mode: 'center'
+
+  # Es importante configurar esto para una buena experiencia en Android 12+.
+  android_12_and_above:
+    color: "#FFFFFF"
+    # Usa la misma imagen de respaldo aquí.
+    image: 'assets/megamind.png' # <- ¡AQUÍ VA EL .PNG!
 
 icons_launcher:
     image_path: "assets/megamind.png"

@@ -1,10 +1,24 @@
 // Importa los paquetes necesarios.
 import 'package:english_words/english_words.dart';
 import 'package:flutter/material.dart';
+
+import 'package:splash_master/splash_master.dart';
 import 'package:provider/provider.dart'; // Importa el paquete provider.
 
 void main() {
-  runApp(MyApp());
+  WidgetsFlutterBinding.ensureInitialized();
+  SplashMaster.initialize();
+   runApp(
+      MaterialApp(
+         home: SplashMaster.lottie(source: AssetSource('assets/animations/Gradient_Diamond.json'), // <--- CAMBIA 'tu_animacion.json'
+
+        // 2. El parámetro 'nextScreen' que es súper importante.
+        //    Le dice a la app a qué pantalla ir después del splash.
+        nextScreen: const MyApp(), ),  // use for lottie
+        
+     
+      ),
+    );
 }
 
 // Widget raíz de la aplicación.
